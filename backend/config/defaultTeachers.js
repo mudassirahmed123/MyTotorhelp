@@ -1,0 +1,58 @@
+const defaultTeachers = [
+  {
+    name: 'Mudassir Ahmed',
+    subject: 'Tajweed & Memorization',
+    description: 'Specializes in helping children memorize the Quran with engaging and gentle methods.',
+    image_url: '/Mudassir.png',
+    bg_color: 'bg-primary-600',
+    gender: 'male',
+    order_index: 1,
+  },
+  {
+    name: 'Nehal Khan',
+    subject: 'Quran & Islamic Studies',
+    description: 'Certified with 3+ years of experience teaching Madani Qaida and advanced Tajweed.',
+    image_url: '/Nehal.png',
+    bg_color: 'bg-primary-600',
+    gender: 'male',
+    order_index: 2,
+  },
+  {
+    name: 'Mubashir Javed',
+    subject: 'Coding / Web Dev (SR.DEV)',
+    description: 'Expert software developer passionate about teaching modern programming languages.',
+    image_url: '/Mubashir.png',
+    bg_color: 'bg-primary-600',
+    gender: 'male',
+    order_index: 3,
+  },
+  {
+    name: 'Nadia Ali',
+    subject: 'Quaida & Tajweed',
+    description: 'Certified Hafiza with 2+ years of experience teaching Madani Qaida and advanced Tajweed.',
+    image_url: '/Nadia.png',
+    bg_color: 'bg-primary-600',
+    gender: 'female',
+    order_index: 4,
+  },
+  {
+    name: 'Kashan UL Hassan',
+    subject: 'Quaida & Tajweed',
+    description: 'Certified Hafiza with 2+ years of experience teaching Madani Qaida and advanced Tajweed.',
+    image_url: '/Kashan.png',
+    bg_color: 'bg-primary-600',
+    gender: 'male',
+    order_index: 5,
+  },
+  {
+    name: 'Aisha Rahman',
+    subject: 'Quaida & Tajweed',
+    description: 'Certified Hafiza with 2+ years of experience teaching Madani Qaida and advanced Tajweed.',
+    image_url: '/Aisha.png',
+    bg_color: 'bg-primary-600',
+    gender: 'female',
+    order_index: 6,
+  },
+];
+
+module.exports = defaultTeachers;
